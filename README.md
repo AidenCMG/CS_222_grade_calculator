@@ -1,9 +1,10 @@
 # CS_222_grade_calculator  
-Created to satisfy the tool-maker achievement
+Created to satisfy the tool-maker achievement  
+This console application is designed to help calculate your final grade in CS 222  
 
 ## How to run  
 From the root of the project directory (CS_222_grade_calculator) run ```python -m main.app```  
-Alternatively, run.py may be used to start the program in an IDE  
+Alternatively, if using an IDE, run.py may be used to start the program  
 To run the tests, install pytest with ```pip install pytest``` and run with ```python -m pytest```
 
 
