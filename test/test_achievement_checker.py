@@ -7,6 +7,9 @@ def test_achievements_needed_for_a_returns_a():
 def test_achievements_needed_for_b_returns_b():
     assert AchievementChecker.check_completed_achievements("4") == Grade.B
 
+def test_five_achievements_needed_for_b_returns_b():
+    assert AchievementChecker.check_completed_achievements("5") == Grade.B
+
 def test_achievements_needed_for_c_returns_c():
     assert AchievementChecker.check_completed_achievements("3") == Grade.C
 

@@ -9,12 +9,12 @@ class AchievementChecker():
 
     def check_completed_achievements(achievements_completed):
 
-        match achievements_completed:
-            case AchievementChecker.achievements_needed_for_a:
-                return Grade.A               
-            case AchievementChecker.achievements_needed_for_b:
-                return Grade.B
-            case AchievementChecker.achievements_needed_for_c:
-                return Grade.C
-            case _:
-                return Grade.D_OR_F
+        if achievements_completed == AchievementChecker.achievements_needed_for_a:
+            return Grade.A
+        elif achievements_completed >= AchievementChecker.achievements_needed_for_b:
+            return Grade.B
+        elif achievements_completed >= AchievementChecker.achievements_needed_for_c:
+            return Grade.C
+        else:
+            return Grade.D_OR_F 
+         
